@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Peace Blur Detector</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <div id="video-wrapper">
+    <video id="video" playsinline muted autoplay></video>
+    <canvas id="canvas"></canvas>
+    <div id="blur-overlay"></div>
+    <div id="peace-badge">✌️ Foto kita blur</div>
+  </div>
+
+  <div id="status-bar">
+    <span>
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Belum dimulai</span>
+    </span>
+    <span id="face-count"></span>
+  </div>
+
+  <button id="start-btn">Mulai Kamera</button>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
